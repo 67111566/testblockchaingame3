@@ -1,0 +1,6 @@
+{
+  "name": "Soul Wraith: NFT Auto-Battler",
+  "description": "A dark fantasy web-based auto-battler where you mint weapons, defeat monsters, and collect NFT monster cards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["Web3 Integration", "Auto-Battle Engine"]
+}
